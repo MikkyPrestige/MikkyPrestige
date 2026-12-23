@@ -2,7 +2,7 @@
 <!--
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=MikkyPrestige&labelColor=%23d9e3f0&countColor=%232ccce4&style=flat)](https://visitorbadge.io/status?path=MikkyPrestige)
 -->
-**Builder & Independent Artist.** -->
+**Builder & Independent Artist.**
 
 I build full-stack web apps, developer tools, AI pipelines, and Web3 utilities. Focused on shipping working software that handles edge cases, not just demos.
 
