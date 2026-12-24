@@ -8,8 +8,8 @@ I build full-stack web apps, developer tools, AI pipelines, and Web3 utilities. 
 
 ### Currently Building
 
+- **Grid Mini-App Lab** — Open-source, browser-based environment for previewing, testing, and debugging LUKSO mini-apps (sandboxed preview, mock UP Provider, and diagnostics).
 - **Minerva AI** — Multi-agent football analytics and prediction system with a self-correcting feedback loop (Python/FastAPI, Next.js/TypeScript, Telegram).
-- **Deadweight** — An on-chain game on LUKSO.
 
 ### Stack
 
